@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo transparent text</title>
+    <link rel="stylesheet" href="/main.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Use this for transparent bg image -->
+      <img class="image" src="/path/to/person-image-transparent-background" />
+
+      <!-- Or use this for transparent bg image -->
+      <!-- <div class="image-div"></div> -->
+
+      <!-- Use this for the transparent text -->
+      <p class="text">WEB DEV</p>
+
+      <!-- Or use this for better browser support (for the transparent text) -->
+      <!-- <svg
+        class="svg-text"
+        width="100%"
+        height="100%"
+        viewBox="100% 100%"
+        xmlns="http://www.w3.org/2000/svg"
+        paint-order="stroke"
+        text-anchor="middle"
+      >
+        <defs>
+          <pattern
+            id="bgImgPattern"
+            width="100%"
+            height="100%"
+            patternUnits="userSpaceOnUse"
+          >
+            <image
+              href="/path/to/person-image-white-background""
+              width="100%"
+              height="100%"
+            />
+          </pattern>
+        </defs>
+
+        <text
+          x="50%"
+          y="76%"
+          stroke="#fff"
+          stroke-width="2px"
+          font-size="220px"
+          font-weight="bolder"
+          fill="url(#bgImgPattern)"
+        >
+          WEB DEV
+        </text>
+      </svg> -->
+    </div>
+  </body>
+</html>
